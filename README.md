@@ -1,16 +1,63 @@
 ## Hi there 👋
+# I'm Jamila
 
-<!--
-**Jamila-Hamida-QA/Jamila-Hamida-QA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## QA Engineer | ISTQB CT-AI Certified
 
-Here are some ideas to get you started:
+I'm a Quality Assurance Engineer with 3+ years of experience in manual testing, automation testing, API testing, and AI system validation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 About Me
+
+- 🔹 Functional & Regression Testing
+- 🔹 Test Automation with Playwright
+- 🔹 API Testing using Postman
+- 🔹 SQL & Database Testing
+- 🔹 Agile Scrum
+- 🔹 AI Testing (ISTQB CT-AI)
+
+---
+
+## 🛠 Tech Stack
+
+- Playwright
+- Katalon
+- JavaScript
+- TypeScript
+- SQL
+- Postman
+- Swagger
+- Jira
+- Xray
+- Azure DevOps
+- Git & GitHub
+
+---
+
+## 📜 Certifications
+
+- ✅ ISTQB CT-AI
+- ✅ ISTQB CTFL
+- ✅ Scrum Fundamentals
+- ✅ ISO 9001 / 14001 / 45001 / 22000
+
+---
+
+## 📂 Featured Projects
+
+🚧 Coming Soon
+
+- Playwright Automation Framework
+- API Testing Collection
+- SQL Practice
+- QA Test Cases
+- AI Testing Examples
+
+---
+
+## 📫 Connect with Me
+
+LinkedIn: https://www.linkedin.com/in/jamila-hamida-250646151/
+
+Email: hamidajamila71@gmail.com
+
