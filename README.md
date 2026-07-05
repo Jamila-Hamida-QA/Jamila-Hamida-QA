@@ -9,12 +9,12 @@ I'm a Quality Assurance Engineer with 3+ years of experience in manual testing, 
 
 ## 💼 About Me
 
-- 🔹 Functional & Regression Testing
-- 🔹 Test Automation with Playwright
-- 🔹 API Testing using Postman
-- 🔹 SQL & Database Testing
-- 🔹 Agile Scrum
-- 🔹 AI Testing (ISTQB CT-AI)
+🔹 Functional & Regression Testing
+🔹 Test Automation with Playwright
+🔹 API Testing using Postman
+🔹 SQL & Database Testing
+🔹 Agile Scrum
+🔹 AI Testing (ISTQB CT-AI)
 
 ---
 
@@ -36,10 +36,10 @@ I'm a Quality Assurance Engineer with 3+ years of experience in manual testing, 
 
 ## 📜 Certifications
 
-- ✅ ISTQB CT-AI
-- ✅ ISTQB CTFL
-- ✅ Scrum Fundamentals
-- ✅ ISO 9001 / 14001 / 45001 / 22000
+ ✅ ISTQB CT-AI
+ ✅ ISTQB CTFL
+ ✅ Scrum Fundamentals
+ ✅ ISO 9001 / 14001 / 45001 / 22000
 
 ---
 
